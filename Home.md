@@ -1,20 +1,12 @@
 <!-- HEADER -->
 <h1 align="center">
+  <br>
+  <a href="https://github.com/Bureau-du-Forestier-en-chef/MoSiR"><img src="https://github.com/Landry-G/MoSiR_images/blob/main/MoSiR-logos-github.png" alt="Modèle de Simulation en Réseau" width="800"></a>
+  <br>
   Modèle de Simulation en Réseau
   <br>
 </h1>
-  
-<p align="center">
-  <a href="#description">Description :book:</a> •
-  <a href="#installation">Installation :floppy_disk:</a> •
-  <a href="#directives">Directives :memo:</a> <br>
-  <a href="#faq">FAQ :pushpin:</a> • 
-  <a href="#développements-futurs">Développements futurs :thought_balloon:</a> • 
-  <a href="#signaler-une-erreur">Signaler une erreur :speech_balloon:</a> • 
-  <a href="#license">License :clipboard:</a>
-</p>
 
-<!-- TEXTE -->
 # Description
 <p align="justify"> 
   MoSiR, acronyme de Modèle de Simulation en Réseau, est un outil puissant conçu par le Bureau du Chef Forestier (BFEC) pour faciliter la modélisation et la simulation du devenir du carbone dans les produits du bois issus de l'exploitation forestière. MoSiR permet de calculer l'impact climatique réel des émissions associées aux produits du bois tout au long de leur durée de vie et de leur fin de vie en permettant à l'utilisateur d'utiliser des architectures de réseau complexes et des données d'entrée associées de manière automatisée. L'interface web de MoSiR sert de passerelle entre la création et la simulation de modèles conceptuels pour les trajectoires du carbone dans les produits du bois et le calcul de leur impact réel sur le climat. Cette interface est facilement accessible à partir de n'importe quel navigateur web. L'interface Web de MoSiR se distingue par sa capacité à charger les cartes Miro créées par l'utilisateur et à les convertir en un fichier JSON qui peut être lu par le calculateur de MoSiR. L'interface Web MoSiR facilite une transition transparente vers le calculateur tout en préservant l'intégrité des données et des propriétés architecturales précédemment construites.
