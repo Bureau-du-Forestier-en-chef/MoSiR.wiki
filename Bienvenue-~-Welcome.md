@@ -2,8 +2,6 @@
   <br>
   <a href="https://github.com/Bureau-du-Forestier-en-chef/MoSiR"><img src="https://github.com/Bureau-du-Forestier-en-chef/MoSiR/blob/master/MoSiR/static/image/MoSiR-logo-github.png" alt="Modèle de Simulation en Réseau" width="1000"></a>
   <br>
-  Modèle de Simulation en Réseau
-  <br>
 </h1>
 
 <h4 align="center"> 
