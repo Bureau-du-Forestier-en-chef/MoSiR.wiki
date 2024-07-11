@@ -17,7 +17,7 @@ Une version de MoSiR, sous format d'application portable, est disponible dans l'
 
  ![mosir_download](https://github.com/Landry-G/MoSiR_images/blob/main/mosir_download.gif)
 
-# Installer MoSiR en tant que package Python
+# Installer en tant que package Python
 
 MoSiR peut être installé sous forme de package Python, à l'intérieur d'un environnement Python 3. Pour ce faire, [pip] et [git] sont nécessaires avant de procéder à l'installation. 
 
