@@ -15,7 +15,7 @@
 
 Bienvenue sur le wiki de MoSiR. Celui-ci est divisé d’abord en deux: une version en français et une version en anglais. Veuillez vous référer au menu à droite pour retrouver les sections désirées. Chaque page inclut également un bouton pour vous rediriger vers la page traduite. Vous trouverez plus bas un exemple d'un bouton, celui-ci vous redirigera vers l'introduction de MoSiR en français. 
 
-<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Description"><img src = "https://img.shields.io/badge/FR-Cliquer_ici_pour_vous_rediriger_vers_l'introduction-blue?style=flat-square" height="25" /></a>
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Introduction-à-MoSiR"><img src = "https://img.shields.io/badge/FR-Cliquer_ici_pour_vous_rediriger_vers_l'introduction-blue?style=flat-square" height="25" /></a>
 
 Welcome to the MoSiR wiki. The wiki is divided into two sections: one in French and one in English. Please refer to the menu on the right to find the desired sections. Each page also includes a button to redirect you to the translated page. Below is an example of a button that will take you to the MoSiR introduction in English.
 
