@@ -6,7 +6,7 @@
 * [Introduction à MoSiR](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Introduction-%C3%A0-MoSiR)
    * [Description](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Introduction-%C3%A0-MoSiR#description)
    * [Pourquoi un tel outil?](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Introduction-%C3%A0-MoSiR#pourquoi-un-tel-outil)
-* [En bref, comment ça fonctionne?](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/En-bref,-comment-%C3%A7a-fonctionne%3F)
+* [En bref, c'est quoi MoSiR?](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/En-bref,-c'est-quoi-MoSiR%3F)
 * [Installation de MoSiR](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Installation-de-MoSiR) 
    * [Application portable](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Installation-de-MoSiR#installer-lapplication-portable)
    * [Package python](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Installation-de-MoSiR#installer-en-tant-que-package-python)
