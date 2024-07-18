@@ -12,3 +12,5 @@ De plus amples détails sont disponibles dans la section [Directives](https://gi
 
 
  ![mosir_example](https://github.com/Landry-G/MoSiR_images/blob/main/mosir_example.gif)
+
+[Passer à la page suivante](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Installation-de-MoSiR) 👈 
