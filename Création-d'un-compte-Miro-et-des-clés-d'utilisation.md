@@ -62,3 +62,5 @@ Si vous avez une installation de l'application portable, les clés d'identificat
    ```python
    ..\envs\MoSiR\Lib\site-packages\MoSiR\mirowrapper\mirowrapper.env
    ```
+
+L'installation est complétée, vous pouvez désormais utiliser MoSiR et son intégration avec Miro! 🎉
