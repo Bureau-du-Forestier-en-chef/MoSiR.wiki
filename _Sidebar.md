@@ -10,7 +10,7 @@
 * [Installation de MoSiR](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Installation-de-MoSiR) 
    * [Application portable](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Installation-de-MoSiR#installer-lapplication-portable)
    * [Package python](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Installation-de-MoSiR#installer-en-tant-que-package-python)
-* [Miro et les clés d'utilisation](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Cr%C3%A9ation-d'un-compte-Miro-et-des-cl%C3%A9s-d'utilisation)
+* [Miro et les clés d'utilisation](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Miro-et-les-cl%C3%A9s-d'utilisation)
    * [Compte Miro](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Cr%C3%A9ation-d'un-compte-Miro-et-des-cl%C3%A9s-d'utilisation#compte-miro)
    * [Appliquer les clés dans MoSiR](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Cr%C3%A9ation-d'un-compte-Miro-et-des-cl%C3%A9s-d'utilisation#appliquer-les-cl%C3%A9s-dans-mosir)
       * [Dans l'interface web](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Cr%C3%A9ation-d'un-compte-Miro-et-des-cl%C3%A9s-d'utilisation#dans-linterface-web)
