@@ -1,8 +1,30 @@
-Si vous utilisez MoSiR comme package python, deux options s'offrent à vous: démarrer l'application web à partir d'un script python ou utiliser seulement le calculateur pour l'intégrer ailleurs. Premièrement, si vous souhaitez démarrer l'application web, le script. Le calculateur de MoSiR peut être directement appelé depuis un script Python sans passer par l'interface web. Par exemple:
-  
+Si vous utilisez MoSiR comme package python, deux options s'offrent à vous: démarrer l'application web à partir d'une invite de commande ou utiliser seulement la fonction du calculateur pour l'intégrer directement dans l'un de vos projets. 
+ 
+Dans une console de commande, il serait possible d'ouvrir l'application web en activant l'environnement conda et en inscrivant la commande `MoSiR`. Le nom de l'environnement doit être celui où MoSiR est installé, il n'est pas nécessaire que celui-ci soit appelé MoSiR. Il serait également possible de lancer le fichier `MoSiR.py` à l'intérieur du package MoSiR. 
+
+```python
+conda activate MoSiR
+MoSiR
+```
+
+Le calculateur de MoSiR peut être utilisé sans passer par l'interface web, sous le fichier `mosir_calculator.py`. Il est possible de l'appeller à l'intérieur d'un script python, grâce à la fonction `run_calculator` ou comme analyseur (parser) dans une invite de commande en appellant le main.
+
+Exemple 1 (python):
+```python
+  from MoSiR import mosir_calculator
+  mosir_calculator.run_calculator(graph_json, input_json, report_json, export_folder)
+```
+
+Exemple 2 (python):
 ```python
   from MoSiR import mosir_calculator
   mosir_calculator.main(['-G', graph_json, '-D', input_json, '-R', report_json, '-E', export_folder])
+```
+
+Exemple 3 (invite de commande):
+```cmd
+conda activate MoSiR
+python mosir_calculator.py -G graph -D input -R report -E export
 ```
 
 Pour fonctionner, le calculateur a besoin d'un fichier `JSON` pour le graphe, un pour les intrants, un pour le rapport et le chemin vers l'endroit où seront les extrants.
