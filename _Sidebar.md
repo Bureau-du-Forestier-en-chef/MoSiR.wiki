@@ -18,4 +18,5 @@
 * [Directives](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Directives)
    * [L'interface web et Miro](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Comment-utiliser-MoSiR-avec-Miro-et-l'interface-web)
    * [Package python](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Comment-utiliser-MoSiR-comme-package-python)
+   * [Nomenclature des fichiers JSON](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Nomenclature-des-fichiers-JSON)
 
