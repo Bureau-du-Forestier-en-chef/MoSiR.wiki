@@ -21,4 +21,5 @@
    * [Nomenclature des fichiers JSON](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Nomenclature-des-fichiers-JSON)
    * [Type de dégradation](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Type-de-d%C3%A9gradation)
 * [Développements futurs](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/D%C3%A9veloppements-futurs)
+* [Signaler une erreur](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Signaler-une-erreur)
 
