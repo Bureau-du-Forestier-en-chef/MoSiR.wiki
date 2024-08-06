@@ -17,3 +17,5 @@
       * [Manuellement dans les fichiers](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Cr%C3%A9ation-d'un-compte-Miro-et-des-cl%C3%A9s-d'utilisation#changer-les-cl%C3%A9s-manuellement-dans-les-fichiers)
 * [Directives](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Directives)
    * [L'interface web et Miro](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Comment-utiliser-MoSiR-avec-Miro-et-l'interface-web)
+   * [Package python](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Comment-utiliser-MoSiR-comme-package-python)
+
