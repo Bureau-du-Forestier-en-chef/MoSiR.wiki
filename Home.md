@@ -6,11 +6,6 @@
   <br>
 </h1>
 
-<h4 align="center"> 
-  <a href="https://forestierenchef.gouv.qc.ca"><img src="https://github.com/Bureau-du-Forestier-en-chef/MoSiR/blob/master/MoSiR/static/image/BFEC.jpg" width="200"></a>
-  <br>
-<h4>
-
 💬 English will follow 👇: 
 
 Bienvenue sur le wiki de MoSiR. Celui-ci est divisé d’abord en deux: une version en français et une version en anglais. Veuillez vous référer au menu à droite pour retrouver les sections désirées. Chaque page inclut également un bouton pour vous rediriger vers la page traduite. Vous trouverez plus bas un exemple d'un bouton, celui-ci vous redirigera vers l'introduction de MoSiR en français. 
