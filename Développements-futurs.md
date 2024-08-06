@@ -3,9 +3,9 @@
 MoSiR est opérationnel dans sa version 1.0.0, il n'en reste pas moins que des développements sont en cours pour améliorer les capacités et l'ergonomie de l'outil et donc maximiser son potentiel d'utilisation par le plus grand nombre. Si au cours de l'utilisation de MoSiR vous percevez en tant qu'utilisateur un potentiel d'amélioration, n'hésitez surtout pas à partager votre idée dans la section discussion du GitHub. Voici une liste d'améliorations futures qui seront ajoutées à MoSiR:
 </p>
 
-- [x] Mathématique de dégradation https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/2
-- [ ] Analyse de sensibilité (Monte-Carlo) https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/39
-- [ ] Ergonomie de MoSiR https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/37 https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/35 https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/14 https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/43
+- [x] Mathématique de dégradation [#2](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/2)
+- [ ] Analyse de sensibilité (Monte-Carlo) [#39](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/39)
+- [ ] Ergonomie de MoSiR [#37](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/37) [#35](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/35) [#14](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/14) [#43](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/issues/43)
 
 Partagez vos idées et suggestions ! :point_right: [Discussions](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/discussions)
 
