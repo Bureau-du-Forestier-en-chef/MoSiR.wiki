@@ -1,1 +1,3 @@
+MoSiR utilise la license [LiLiQ-R 1.1](https://github.com/gcyr/FMT/blob/master/LICENSES/EN/LILIQ-R11EN.pdf)
+
 ![BFEC](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/blob/master/MoSiR/static/image/BFEC.jpg)
