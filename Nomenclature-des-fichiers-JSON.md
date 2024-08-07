@@ -108,3 +108,5 @@ Si les unités des résultats sont en w/m2 ou en tCO2eq, un nom de gaz doit êtr
 "Output file extension": ".csv"
 }
 ```
+
+[Passer à la page suivante](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Type-de-d%C3%A9gradation) 👈 
