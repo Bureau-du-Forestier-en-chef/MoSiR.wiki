@@ -3,7 +3,7 @@ Le calculateur de MoSiR doit lire des fichiers JSON pour fonctionner. En utilisa
 ### JSON d'un graphe
   
 <p align = "justify">
-  Ce fichier correspond à l'architecture du graphe intitulé "Example" où les différents nœuds sont listés ainsi que les liens qui les unissent. Le JSON d'un graphe contient deux éléments, les "nodes" pour nœud et les "edges" pour les liens. Les nœuds doivent avoir dans leur identification s'ils sont des nœuds de dégradation ("Decay") ou de recyclage ("Recycling"). Une valeur de 1 indique vrai et 0 pour faux. On y retrouve également la valeur "Name" pour le nom du nœud. Les paramètres X et Y sont nécessaires seulement dans la représentation du graphe dans l'onglet visualiser, ils ne sont pas obligatoires au fonctionnement du calculateur.
+  Ce fichier correspond à l'architecture du graphe intitulé "Example" où les différents nœuds sont listés ainsi que les liens qui les unissent. Le JSON d'un graphe contient deux éléments, les "nodes" pour les nœuds et les "edges" pour les liens. Les nœuds doivent avoir dans leur identification s'ils sont des nœuds de dégradation ("Decay") ou de recyclage ("Recycling"). Une valeur de 1 indique vrai et 0 pour faux. On y retrouve également la valeur "Name" pour le nom du nœud. Les paramètres X et Y sont nécessaires seulement dans la représentation du graphe dans l'onglet visualiser, ils ne sont pas obligatoires au fonctionnement du calculateur.
   Comme pour les nœuds, les liens ont besoin d'un identifiant unique. Ils doivent également indiquer l'ID du nœud de départ ("From"), le nœud d'arrivée ("To"), la valeur de la proportion entre les deux nœuds (comme dans le pense-bête) et finalement si le lien représente un débordement (overflow).
 </p>
 
@@ -37,7 +37,7 @@ Le calculateur de MoSiR doit lire des fichiers JSON pour fonctionner. En utilisa
     }
 }
 ```
-### JSON des inputs
+### JSON des entrées
 
 <p align = "justify">
 Ce JSON comprend 3 informations: le flux en intrant dans nos premiers nœuds (Inputs), les valeurs de dégradation pour nos nœuds concernés (Decay) et les unités (Unit) de nos intrants. Premièrement, à titre de validation et pour de futures implémentations, il est nécessaire de bien indiquer ici aussi le nom du graphe concerné (Example) pour faire le pont correctement entre les différents fichiers JSON. Pour les intrants, on doit y inscrire le nœud dans lequel ces flux vont rentrer, "Harvested Biomass" dans notre cas, et les différents temps associés à une valeur. Il est nécessaire que ce nœud (Harvested Biomass) soit un nœud d'entrée, donc qui n'a aucun lien entrant dans celui-ci. Dans cet exemple, il aurait été possible d'inscrire une année 0. Si une année n'est pas indiquée, MoSiR retourne 0 comme valeur.

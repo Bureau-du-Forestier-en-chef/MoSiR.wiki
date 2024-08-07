@@ -1,4 +1,4 @@
-[Page d'acceuil ~ Home page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki)
+[Page d'accueil ~ Home page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki)
 
 ***
 **Table des matières**

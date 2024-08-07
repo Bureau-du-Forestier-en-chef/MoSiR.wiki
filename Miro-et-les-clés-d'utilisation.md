@@ -3,7 +3,7 @@
 Les étapes de cette section sont nécessaires pour importer des graphiques depuis Miro. Si vous souhaitez importer vos graphiques directement à partir d'un fichier JSON, les étapes suivantes ne sont pas obligatoires pour faire fonctionner le reste du package ou de l'application MoSiR.
 
 1. Avec l'adresse courriel désirée, créer d'abord un compte Miro gratuit à partir de `https://miro.com/`
-2. Naviguer vers les paramètres de l'utilisateur, puis, sélectionner `Vos applications` dans le menu.
+2. Naviguer vers les paramètres de l'utilisateur, puis sélectionner `Vos applications` dans le menu.
    Cliquer sur `Créer une nouvelle application` et entrer un nom d'application, celui-ci n'a pas d'importance.
 
    ![miro_creation_1](https://github.com/Landry-G/MoSiR_images/blob/main/miro_creation_1.gif)  
@@ -14,7 +14,7 @@ Les étapes de cette section sont nécessaires pour importer des graphiques depu
 
 
 3. Naviguer vers "URL de l'application" et entrer http://localhost:3000
-4. Dans la section, "Rediriger l'URI pour OAuth2.0", entrer ces trois adresses:
+4. Dans la section, "Rediriger l'URI pour OAuth2.0", entrez ces trois adresses:
    <pre>
    http://localhost:3000/redirect
    https://miro.com/app-install-completed

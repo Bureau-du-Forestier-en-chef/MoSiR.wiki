@@ -7,7 +7,7 @@ conda activate MoSiR
 MoSiR
 ```
 
-Le calculateur de MoSiR peut être utilisé sans passer par l'interface web, sous le fichier `mosir_calculator.py`. Il est possible de l'appeller à l'intérieur d'un script python, grâce à la fonction `run_calculator` ou comme analyseur (parser) dans une invite de commande en appellant le main.
+Le calculateur de MoSiR peut être utilisé sans passer par l'interface web, sous le fichier `mosir_calculator.py`. Il est possible de l'appeler à l'intérieur d'un script python, grâce à la fonction `run_calculator` ou comme analyseur (parser) dans une invite de commande en appelant le programme principale ("main").
 
 Exemple 1 (python):
 ```python
