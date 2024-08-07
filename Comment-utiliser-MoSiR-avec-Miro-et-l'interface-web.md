@@ -67,3 +67,5 @@ En bref:
 * Nœud de dégradation: Forme = "cercle", Bordure = "dashed"
 * Nœud d'émissions de GES: Le nom du nœud doit faire apparaitre clairement la molécule voulue. Exemples : CH4 emissions / CO2 emissions / N2O emissions
 </details>
+
+[Passer à la page suivante](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Comment-utiliser-MoSiR-comme-package-python) 👈 
