@@ -64,3 +64,5 @@ Si vous avez une installation de l'application portable, les clés d'identificat
    ```
 
 L'installation est complétée, vous pouvez désormais utiliser MoSiR et son intégration avec Miro! 🎉
+
+[Passer à la page suivante](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Comment-utiliser-MoSiR-avec-Miro-et-l'interface-web) 👈 
