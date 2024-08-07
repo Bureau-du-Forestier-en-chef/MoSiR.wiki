@@ -9,3 +9,5 @@ Il y a donc dans MoSiR l'option de choisir son équation de dégradation (expone
 Un fichier Excel pour déterminer manuellement l'alpha et le bêta est disponible sous `MoSiR\gamma_distribution\gamma_decay.xlsx` autant dans le GitHub que dans l'application portable. 
 
 Le calcul de dégradation dans Python s'effectue avec le package `Scipy` dans le module `stats` et la fonction `gamma.cdf`. Voir la [documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.gamma.html) pour plus de détails.
+
+[Passer à la page suivante](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/D%C3%A9veloppements-futurs) 👈
