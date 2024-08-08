@@ -13,4 +13,4 @@ Further details are available in the [Guidelines](https://github.com/Bureau-du-F
 
  ![mosir_example](https://github.com/Landry-G/MoSiR_images/blob/main/mosir_example.gif)
 
-[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Installation-de-MoSiR) 👈 
+[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/MoSiR-installa) 👈 

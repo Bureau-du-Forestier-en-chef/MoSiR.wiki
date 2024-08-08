@@ -23,3 +23,26 @@
 * [Développements futurs](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/D%C3%A9veloppements-futurs)
 * [Signaler une erreur](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Signaler-une-erreur)
 
+***
+**Table of contents**
+
+* [Introduction to MoSiR](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Introduction-to-MoSiR)
+   * [Description](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Introduction-to-MoSiR#description)
+   * [Pourquoi un tel outil?](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Introduction-to-MoSiR#why-this-tool)
+* [In brief](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/In-brief)
+* [MoSiR installation](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/MoSiR-installation) 
+   * [Install the portable application](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/MoSiR-installation#install-the-portable-application)
+   * [Package python](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/MoSiR-installation#install-as-a-python-package)
+* [Miro and user keys](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Miro-and-user-keys)
+   * [Miro account](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Miro-and-user-key#miro-account)
+   * [Applying keys in MoSiR](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Miro-and-user-keys#applying-keys-in-MoSiR)
+      * [In the web interface](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Miro-and-user-keys#in-the-web-interface)
+      * [Changing keys manually in files](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Miro-and-user-keys#changing-keys-manually-in-files)
+* [Guidelines](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Guidelines)
+   * [Web interface and Miro](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/How-to-use-MoSiR-with-Miro-and-the-web-interface)
+   * [Python package](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/How-to-use-MoSiR-as-a-python-package)
+   * [Nomenclature of JSON files](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Nomenclature-of-JSON-files)
+   * [Type of degradation](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Type-of-degradation)
+* [Future developments](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Future-developments)
+* [Report a bug](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Report-a-bug)
+
