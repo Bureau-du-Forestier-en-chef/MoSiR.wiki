@@ -68,4 +68,4 @@ In a nutshell:
 * GHG emissions node: The name of the node must clearly show the desired molecule. Examples: CH4 emissions / CO2 emissions / N2O emissions
 </details>
 
-[Passer à la page suivante](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Comment-utiliser-MoSiR-comme-package-python) 👈 
+[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/How-to-use-MoSiR-as-a-python-package) 👈 

@@ -39,7 +39,7 @@ Les clés d'identification Miro générées au point 2 peuvent être modifiées 
 La méthode la plus facile d'inscrire vos clés ou de les changer est à partir de l'interface web.
 
 1. Ouvrir l'application MoSiR <br>
-   Pour l'application portable, un fichier exécutable `MoSiR.exe` se retrouve dans le dossier d'installation. Si vous voulez démarrer l'application web à partir du package python, le script `MoSiR.py` doit être lancé depuis son environnement où il est installé. Le script se retrouve sous `..\envs\MoSiR\Scripts\MoSiR.py`.
+   Pour l'application portable, un fichier exécutable `MoSiR.exe` se retrouve dans le dossier d'installation. Si vous voulez démarrer l'application web à partir du package python, vous pouvez écrire la commande `MoSiR` dans une invite de commande après avoir activé votre environnement.
 2. Sélectionner l'option `Récupérer dans Miro`
 3. Cliquer sur `Changer les clés d'identification Miro` <br>
    Inscrire le `Client ID` et le `Client secret` qui ont été générés à l'étape 2.
