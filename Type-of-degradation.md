@@ -12,4 +12,4 @@ An Excel file for manually determining alpha and beta is available under `MoSiR\
 
 Degradation calculation in Python is performed using the `Scipy` package in the `stats` module and the `gamma.cdf` function. See [documentation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.gamma.html) for more details.
 
-[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Future-developpments) 👈
+[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Future-developments) 👈
