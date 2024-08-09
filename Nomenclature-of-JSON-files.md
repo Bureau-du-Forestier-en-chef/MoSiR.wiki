@@ -111,4 +111,4 @@ If results units are in w/m2 or tCO2eq, a gas name must be present in each node 
 }
 ```
 
-[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Type-de-d%C3%A9gradation) 👈 
+[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Type-of-degradation) 👈 
