@@ -1,3 +1,5 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Miro-et-les-cl%C3%A9s-d'utilisation"><img src = "https://img.shields.io/badge/FR-Version%20française-blue?style=flat-square" height="25" /></a>
+
 # Miro account
 
 The steps in this section are required to import graphics from Miro. If you wish to import your graphics directly from a JSON file, the following steps are not required to run the rest of the MoSiR package or application.
