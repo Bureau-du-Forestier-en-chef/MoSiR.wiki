@@ -1,3 +1,4 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/D%C3%A9veloppements-futurs"><img src = "https://img.shields.io/badge/FR-Version%20française-blue?style=flat-square" height="25" /></a>
 
 <p align="justify">
 MoSiR is now operational, but developments are still underway to improve the tool's capabilities and ergonomics, and thus maximize its potential for use by as many people as possible. If, in the course of using MoSiR, you, as a user, perceive a potential improvement, don't hesitate to share your idea in the GitHub discussion section. Here is a list of future enhancements that will be added to MoSiR (in french at the moment):
