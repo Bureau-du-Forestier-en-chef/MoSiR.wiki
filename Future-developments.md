@@ -32,5 +32,5 @@ Should these three GES be sufficient for the vast majority of users, additions c
   	In version 1.0, MoSiR is only a tool for tracking the fate of materials in a flow architecture, while at the same time providing a carbon and/or climate reading of GHG emissions.
 MoSiR requires information to be requested from the user in order to function correctly. However, starting from a basic architecture and the imposition of constraints, it may be relevant to enable the tool to establish the material flows most likely to meet an emissions target set by the user, MoSiR would thus be capable of linear programming optimization.
 
-[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Signaler-une-erreur) 👈
+[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Report-a-bug) 👈
 	
