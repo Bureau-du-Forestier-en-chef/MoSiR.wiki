@@ -1,3 +1,5 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/MoSiR-installation"><img src = "https://img.shields.io/badge/EN-English%20version-blue?style=flat-square" height="25" /></a>
+
 <p align="justify"> 
 L'installation peut se faire sous deux formats: en tant que package python ou comme une application indépendante et portable. Dans les deux cas, si l'utilisateur souhaite passer par Miro pour transformer ses graphes en fichier JSON, il est nécessaire de se créer un compte Miro et de générer ses clés d'application.
 Cette section servira à décrire la manière d'installer MoSiR sous forme d'application portable ou comme package python. Une autre section sera dédiée à la création d'un compte Miro et générer les clés d'utilisation. 
