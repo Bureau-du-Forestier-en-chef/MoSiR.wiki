@@ -1,3 +1,5 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Guidelines"><img src = "https://img.shields.io/badge/EN-English%20version-blue?style=flat-square" height="25" /></a>
+
 Voici les différentes directives à prendre en compte pour le bon fonctionnement de MoSiR. Celles-ci sont divisées en différentes sections. 
 
 * [Comment utiliser MoSiR avec Miro et l'interface web](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Comment-utiliser-MoSiR-avec-Miro-et-l'interface-web)
