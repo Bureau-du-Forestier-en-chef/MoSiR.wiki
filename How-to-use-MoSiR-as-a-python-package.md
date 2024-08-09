@@ -33,4 +33,4 @@ To operate, the calculator needs a `JSON` file for the graph, one for the inputs
 
 For a new user, it would be advisable to use the Miro interface first, as it automatically generates `JSON` files for the graph, inputs and report. These application-generated files are available in the `Download` tab once you've imported your graph and filled in the `Calculate` tab. These `JSON` files can then be used as a template for the file structure. Example files are also available on the MoSiR Github under `example\Inputs`.
 
-[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Nomenclature-des-fichiers-JSON) 👈 
+[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Nomenclature-of-JSON-files) 👈 
