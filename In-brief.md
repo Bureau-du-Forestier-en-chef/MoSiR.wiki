@@ -1,3 +1,6 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/En-bref"><img src = "https://img.shields.io/badge/FR-Version%20française-blue?style=flat-square" height="25" /></a>
+
+
 <p align = "justify">
 MoSiR has two components: a calculator and a web interface. MoSiR is basically a calculator in the form of a Python package. An application using a web interface has been created to facilitate its use without having to use Python. The MoSiR interface uses the Miro platform to facilitate the creation of wood product networks. 
 </p>
