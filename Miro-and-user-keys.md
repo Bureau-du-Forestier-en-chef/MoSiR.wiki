@@ -67,4 +67,4 @@ If you have a portable application installed, you'll find the identification key
 
 Now that installation is complete, you can use MoSiR and its integration with Miro!  🎉
 
-[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Directives) 👈 
+[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Guidelines) 👈 
