@@ -1,3 +1,5 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Nomenclature-des-fichiers-JSON"><img src = "https://img.shields.io/badge/FR-Version%20française-blue?style=flat-square" height="25" /></a>
+
 MoSiR's calculator must read JSON files in order to function. When using MoSiR as a python package, you need to manually build your JSON files to use the calculator. The interface takes care of translating user input into JSON files. Example files are available on MoSiR's GitHub in the folder Example\Inputs.
 
 ### JSON of a graph
