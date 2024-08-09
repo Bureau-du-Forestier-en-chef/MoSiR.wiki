@@ -1,3 +1,4 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Future-developments"><img src = "https://img.shields.io/badge/EN-English%20version-blue?style=flat-square" height="25" /></a>
 
 <p align="justify">
 MoSiR est opérationnel, il n'en reste pas moins que des développements sont en cours pour améliorer les capacités et l'ergonomie de l'outil et donc maximiser son potentiel d'utilisation par le plus grand nombre. Si au cours de l'utilisation de MoSiR vous percevez en tant qu'utilisateur un potentiel d'amélioration, n'hésitez surtout pas à partager votre idée dans la section discussion du GitHub. Voici une liste d'améliorations futures qui seront ajoutées à MoSiR:
