@@ -1,3 +1,5 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/How-to-use-MoSiR-as-a-python-package"><img src = "https://img.shields.io/badge/FR-English%20version-blue?style=flat-square" height="25" /></a>
+
 Si vous utilisez MoSiR comme package python, deux options s'offrent à vous: démarrer l'application web à partir d'une invite de commande ou utiliser seulement la fonction du calculateur pour l'intégrer directement dans l'un de vos projets. 
  
 Dans une console de commande, il serait possible d'ouvrir l'application web en activant l'environnement conda et en inscrivant la commande `MoSiR`. Le nom de l'environnement doit être celui où MoSiR est installé, il n'est pas nécessaire que celui-ci soit appelé MoSiR. Il serait également possible de lancer le fichier `MoSiR.py` à l'intérieur du package MoSiR. 
