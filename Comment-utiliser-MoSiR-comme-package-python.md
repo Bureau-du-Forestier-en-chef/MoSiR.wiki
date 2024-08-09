@@ -1,4 +1,4 @@
-<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/How-to-use-MoSiR-as-a-python-package"><img src = "https://img.shields.io/badge/FR-English%20version-blue?style=flat-square" height="25" /></a>
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/How-to-use-MoSiR-as-a-python-package"><img src = "https://img.shields.io/badge/EN-English%20version-blue?style=flat-square" height="25" /></a>
 
 Si vous utilisez MoSiR comme package python, deux options s'offrent à vous: démarrer l'application web à partir d'une invite de commande ou utiliser seulement la fonction du calculateur pour l'intégrer directement dans l'un de vos projets. 
  
