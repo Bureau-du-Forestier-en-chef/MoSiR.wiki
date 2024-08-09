@@ -1,3 +1,4 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Signaler-une-erreur"><img src = "https://img.shields.io/badge/FR-Version%20française-blue?style=flat-square" height="25" /></a>
 
 If you encounter an error, the preferred way is via [Issues] on GitHub. On the MoSiR `Issues` page, click on `New issue`. You need to provide as much information as possible to reproduce the error you are encountering. Ideally, provide the JSON files that enable you to reproduce the error (graph, import and report).
 
