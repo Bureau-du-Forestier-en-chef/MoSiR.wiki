@@ -1,4 +1,4 @@
-<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Introduction-to-MoSiR"><img src = "https://img.shields.io/badge/EN-English-version-blue?style=flat-square" height="25" /></a>
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Introduction-to-MoSiR"><img src = "https://img.shields.io/badge/EN-English%20version-blue?style=flat-square" height="25" /></a>
 
 # Description
 <p align="justify"> 
