@@ -34,7 +34,7 @@ MoSiR can be installed as a Python package within a Python 3 environment. To do 
 To check which versions are available, visit the [Releases] page (https://github.com/Bureau-du-Forestier-en-chef/MoSiR/releases). It's best to use the latest version.
 </details>
 
-[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Miro-et-les-cl%C3%A9s-d'utilisation) 👈 
+[Next page](https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/Miro-and-user-keys) 👈 
 
 [pip]: https://pypi.org/project/pip/
 [tag]: https://github.com/Bureau-du-Forestier-en-chef/MoSiR/tags
