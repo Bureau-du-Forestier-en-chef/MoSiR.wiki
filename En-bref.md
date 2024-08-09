@@ -1,3 +1,5 @@
+<a href = "https://github.com/Bureau-du-Forestier-en-chef/MoSiR/wiki/In-brief"><img src = "https://img.shields.io/badge/EN-English%20version-blue?style=flat-square" height="25" /></a>
+
 <p align = "justify">
 MoSiR comporte deux volets: un calculateur et une interface web. MoSiR est à la base un calculateur sous forme de package Python. Une application utilisant une interface web a été créée pour faciliter son utilisation sans devoir passer par Python. L'interface MoSiR utilise la plateforme Miro pour faciliter la création de réseau de produit du bois. 
 </p>
