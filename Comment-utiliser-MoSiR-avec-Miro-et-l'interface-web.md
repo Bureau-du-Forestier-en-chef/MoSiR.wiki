@@ -59,6 +59,9 @@ Une fois dans MoSiR, celui-ci est interprété sans les rectangles et les propor
 
 ![split_in_mosir](https://github.com/Landry-G/MoSiR_images/blob/main/split_in_mosir.png)
 
+> [!NOTE]
+> Dans la version actuelle de MoSiR, il n'est pas possible de pouvoir importer plus d'un graphe à la fois. Conséquemment, lorsqu'un nouveau graphe est importé depuis Miro ou manuellement depuis vos fichiers, l'ensemble des anciens fichiers en mémoire (JSON de graphe, de import et de report) sont supprimés. Pour éviter que d'anciens JSON soit utilisés sur le mauvais graphe, il était plus pratique de nettoyer les fichiers non nécessaires. Il est donc important, lors de l'importation manuelle de vos fichiers, de commencer par votre fichier de graphe pour ne pas supprimer les JSON de import ou de report que vous aimeriez importer également. L'importation de plusieurs graphes, ou même de plusieurs fichiers en même temps, sera implémentée dans une version ultérieure.
+
 En bref:
 * Nœud: Forme = cercle, nom unique
 * Les rectangles servent à annoter le graphe entre deux nœuds normaux
