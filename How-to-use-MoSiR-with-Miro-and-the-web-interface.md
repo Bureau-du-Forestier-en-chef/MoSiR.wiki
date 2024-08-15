@@ -59,6 +59,9 @@ Once in MoSiR, it is interpreted without the rectangles and the proportions are 
 
 ![split_in_mosir](https://github.com/Landry-G/MoSiR_images/blob/main/split_in_mosir.png)
 
+> [!NOTE]
+> In the current version of MoSiR, it is not possible to import more than one graph at a time. Consequently, when a new graph is imported from Miro or manually from your files, all the old files in memory (graph, import and report JSONs) are deleted. To avoid old JSONs being used on the wrong graph, it was more practical to clean up unnecessary files. It is therefore important, when importing your files manually, to start with your graph file, so as not to delete any import or report JSONs that you'd also like to keep. Importing multiple graphs, or even multiple files at the same time, will be implemented in a later version.
+
 In a nutshell:
 * Node: Shape = circle, unique name without comma
 * Rectangles are used to annotate the graph between two normal nodes
