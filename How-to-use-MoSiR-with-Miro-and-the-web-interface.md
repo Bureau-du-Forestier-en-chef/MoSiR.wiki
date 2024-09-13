@@ -59,6 +59,20 @@ Once in MoSiR, it is interpreted without the rectangles and the proportions are 
 
 ![split_in_mosir](https://github.com/Landry-G/MoSiR_images/blob/main/split_in_mosir.png)
 
+<p align = "justify">
+To facilitate ergonomics, in version 1.1.0 it is now possible to set several proportions in a post-it to change the breakdown of your graph over time. The proportion between two nodes can change values several times, depending on the user's choices. It's important to bear in mind that time 0 exists (and must be specified) and that it's necessary to ensure that all links leaving a node are equal to 100% over the entire simulation. There are two ways of doing this: by writing the proportions as a list, or by associating them with a year.
+
+When you write different proportions separated by commas in list form, e.g. 40%, 50%, 60%, MoSiR deduces that the proportion at time 0 is 40%, that at time 1 is 50% and that at time 2 is 60%. For the rest of the simulation, i.e. from time 2 onwards, MoSiR assumes that the proportion remains at 60%.
+
+Since it can be time-consuming to list all the proportions, it is also possible to associate them with a year. For example, if at time 0 our proportion is 75%, but this becomes 25% at year 20, you could write your reminder like this: 0: 75%, 20: 25%. Again, the different values are separated by a comma, the difference is that you must specify the year before by separating the year and the percentage with a colon (:). It is not possible to mix the two methods. If you associate a proportion with a year, you must do so for all values, starting with year 0.
+
+It's essential to bear in mind that year 0 exists. If, for example, your proportions are 40%, 50%, 60%, but you enter a first input at year 1 in your JSON or interface, then your 40% proportion will never be used. It's a good idea to understand how the flux is retained in your graph (by decay nodes or recycling nodes) or whether it immediately moves on to the next node before entering changing proportions.
+
+Here's an example of both ways of proceeding. It's important to ensure that the sum of outgoing links is 100%.
+</p>
+
+![multiple_proportion](https://github.com/Landry-G/MoSiR_images/blob/main/multiple_proportion.png)
+
 > [!NOTE]
 > In the current version of MoSiR, it is not possible to import more than one graph at a time. Consequently, when a new graph is imported from Miro or manually from your files, all the old files in memory (graph, import and report JSONs) are deleted. To avoid old JSONs being used on the wrong graph, it was more practical to clean up unnecessary files. It is therefore important, when importing your files manually, to start with your graph file, so as not to delete any import or report JSONs that you'd also like to keep. Importing multiple graphs, or even multiple files at the same time, will be implemented in a later version.
 

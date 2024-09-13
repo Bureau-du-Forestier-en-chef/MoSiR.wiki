@@ -59,6 +59,20 @@ Une fois dans MoSiR, celui-ci est interprété sans les rectangles et les propor
 
 ![split_in_mosir](https://github.com/Landry-G/MoSiR_images/blob/main/split_in_mosir.png)
 
+<p align = "justify">
+Pour faciliter l'ergonomie, il maintenant possible dans la version 1.1.0 de mettre plusieurs proportions dans un pense-bête pour changer la ventilation de votre graphe au fil du temps. La proportion entre deux nœuds peut changer de valeurs à plusieurs reprises, selon les choix de l'utilisateur. Il est important de prendre en considération que le temps 0 existe (et qu'il doit être spécifié) et qu'il est nécessaire de s'assurer que l'ensemble des liens sortant d'un nœud soit égal à 100% sur l'ensemble de la simulation. Il existe deux façons de procéder: en écrivant les proportions sous forme de liste ou en les associant à une année.
+
+Lorsque vous écrivez différentes proportions séparées par des virgules sous forme de liste, par exemple 40%, 50%, 60%, MoSiR en déduit que la proportion au temps 0 est de 40%, celle au temps 1 est de 50% et celle au temps 2 est de 60%. Pour tout le reste de la simulation, donc à partir du temps 2, MoSiR prend en compte que la proportion reste à 60%.
+
+Puisqu'il peut être long de tout énumérer les proportions, il est également possible de les associer à une année. Par exemple, si au temps 0 notre proportion est de 75%, mais que celle-ci devient de 25% à l'année 20, vous pourriez écrire votre pense-bête de cette manière: 0: 75%, 20: 25%. Encore une fois les différentes valeurs sont séparées par une virgule, la différence est que vous devez spécifier l'année avant en séparant l'année et le pourcentage par deux-points (:). Il n'est pas possible de mélanger les deux manières de procéder. Si vous associez une proportion à une année, vous devez le faire pour l'ensemble des valeurs en commençant par l'année 0.
+
+Il est primordial de prendre en considération que l'année 0 existe. Si par exemple vos proportions sont de 40%, 50%, 60%, mais que vous inscrivez un premier flux de matière à l'année 1 dans votre JSON ou l'interface, alors votre proportion de 40% ne sera jamais utilisée. Il est recommandé de bien comprendre comment votre matière est retenue dans votre graphe (par des nœuds de dégradation ou de recyclage) ou si celle-ci passe immédiatement au nœud suivant avant d'y inscrire des proportions changeantes.
+
+Voici un exemple des deux façons de procéder, il est important de s'assurer que la somme des liens sortants soient de 100%.
+</p>
+
+![multiple_proportion](https://github.com/Landry-G/MoSiR_images/blob/main/multiple_proportion.png)
+
 > [!NOTE]
 > Dans la version actuelle de MoSiR, il n'est pas possible de pouvoir importer plus d'un graphe à la fois. Conséquemment, lorsqu'un nouveau graphe est importé depuis Miro ou manuellement depuis vos fichiers, l'ensemble des anciens fichiers en mémoire (JSON de graphe, de import et de report) sont supprimés. Pour éviter que d'anciens JSON soit utilisés sur le mauvais graphe, il était plus pratique de nettoyer les fichiers non nécessaires. Il est donc important, lors de l'importation manuelle de vos fichiers, de commencer par votre fichier de graphe pour ne pas supprimer les JSON de import ou de report que vous aimeriez importer également. L'importation de plusieurs graphes, ou même de plusieurs fichiers en même temps, sera implémentée dans une version ultérieure.
 

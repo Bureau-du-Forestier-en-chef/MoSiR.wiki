@@ -7,7 +7,7 @@ Le calculateur de MoSiR doit lire des fichiers JSON pour fonctionner. En utilisa
 <p align = "justify">
   Ce fichier correspond à l'architecture du graphe intitulé "Example" où les différents nœuds sont listés ainsi que les liens qui les unissent. Le JSON d'un graphe contient deux éléments, les "nodes" pour les nœuds et les "edges" pour les liens. Chaque nœuds et liens ont un ID unique généré automatiquement par Miro. Les nœuds doivent avoir dans leur identification s'ils sont des nœuds de dégradation ("Decay") ou de recyclage ("Recycling") selon 'true' pour vrai et 'false' pour faux. On y retrouve également la valeur "Name" pour le nom du nœud. Les paramètres X et Y sont nécessaires seulement dans la représentation du graphe dans l'onglet visualiser, ils ne sont pas obligatoires au fonctionnement du calculateur.
 
-  Comme pour les nœuds, les liens ont besoin d'un identifiant unique. Ils doivent également indiquer l'ID du nœud de départ ("From"), le nœud d'arrivée ("To"), la valeur de la proportion entre les deux nœuds (comme dans le pense-bête) et finalement si le lien représente un débordement (overflow).
+  Comme pour les nœuds, les liens ont besoin d'un identifiant unique. Ils doivent également indiquer l'ID du nœud de départ ("From"), le nœud d'arrivée ("To"), la valeur de la proportion entre les deux nœuds (comme dans le pense-bête) sans le "%" et finalement si le lien représente un débordement (overflow). Si plusieurs proportions sont écrites pour un lien, il est nécessaire de mettre en forme les données selon si vous les écrivez comme une liste (ex: 40%, 50%, 60%) ou les associants avec une années (ex: 0: 75%, 20: 25%). La seule particularité, les liste doivent être entourées de crochet "[]" et les associations avec des accolades "{}". Un exemple est illustré plus bas dans le JSON.
 </p>
 
 ```python
@@ -122,16 +122,22 @@ Le calculateur de MoSiR doit lire des fichiers JSON pour fonctionner. En utilisa
                 "From": 3458764588334842655,
                 "To": 3458764589415389392,
                 "Values": [
-                    0.5
+                    0.4,
+                    0.4,
+                    0.4,
+                    0.4,
+                    0.4,
+                    0.6
                 ],
                 "Overflow": false
             },
             "3458764589415257805": {
                 "From": 3458764588334842655,
                 "To": 3458764589415389517,
-                "Values": [
-                    0.5
-                ],
+                "Values": {
+                    "0": 0.6,
+                    "5": 0.4
+                },
                 "Overflow": false
             },
             "3458764589415568107": {
