@@ -14,7 +14,7 @@ Une version de MoSiR, sous format d'application portable, est disponible dans l'
 3. Télécharger le fichier `MoSiR.dist.zip` et le décompresser à l'endroit souhait 
 4. Dans le dossier `MoSiR.dist`, ouvrir le fichier `MoSiR.exe`. 
 > [!NOTE]
-> Selon les paramètres d'affichage de votre explorateur de fichier, le fichier `MoSiR.exe` n'a peut-être pas son extension `.exe` d'affichée à la fin. 
+> Selon les paramètres d'affichage de votre explorateur de fichier, le fichier `MoSiR.exe` n'a peut-être pas son extension `.exe` d'affichée à la fin. Windows peut également afficher un message d'avertissement puisqu'il empêche l'exécution d'une application lui étant inconnue (MoSiR.exe). Vous pouvez simplement cliquer sur "Informations supplémentaires" et "Exécuter quand même". 
 5. MoSiR devrait s'ouvrir dans votre navigateur web par défaut dans les instants suivants.
 
  ![mosir_download](https://github.com/Landry-G/MoSiR_images/blob/main/mosir_download.gif)
