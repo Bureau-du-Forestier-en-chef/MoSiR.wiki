@@ -24,7 +24,7 @@ A portable application version of MoSiR is available on the [Releases](https://g
 MoSiR can be installed as a Python package within a Python 3 environment. To do this, [pip] and [git] are required before installation.
 
 1. In a terminal, activate the desired environment, then enter this command line:
-   ``python
+   ```python
    pip install git+https://github.com/Bureau-du-Forestier-en-chef/MoSiR
    ```
    To install a specific version of MoSiR, listed under the different [tag], simply add @tag at the end. For example:
